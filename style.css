@@ -20,14 +20,6 @@ body {
     gap: 20px;
 }
 
-.header,
-.hero,
-.about,
-.gallery,
-.footer {
-    border-radius: 10px;
-}
-
 .header {
     background-color: #d9e8f5;
     display: flex;
